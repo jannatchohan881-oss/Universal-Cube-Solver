@@ -1,0 +1,28 @@
+{
+  "name": "universal-cube-solver-server",
+  "version": "1.0.0",
+  "description": "Backend server for the Universal Cube Solver using Node.js and Express.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "cube",
+    "solver",
+    "nodejs",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cube-solver": "^2.4.1",
+    "cubejs": "^1.1.0",
+    "express": "^4.17.1",
+    "kociemba-solver-stub": "file:./stubs/kociemba-solver-stub"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

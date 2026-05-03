@@ -1,0 +1,371 @@
+/* =========================================
+   UNIVERSAL CUBE SOLVER – UI REFINEMENT
+   Focus: Spacing + Readability
+========================================= */
+
+:root {
+    --bg-dark: #0a0d12;
+    --bg-card: #141922;
+    --bg-soft: #1c2330;
+
+    --text-main: #ffffff;
+    --text-muted: #cfd6e1;
+    --text-soft: #9aa4b2;
+
+    --accent: #33ccff;
+    --accent-hover: #00aaff;
+    --accent-glow: rgba(51, 204, 255, 0.55);
+
+    --cube-red: #ff4d4d;
+    --cube-orange: #ffad33;
+    --cube-blue: #4d79ff;
+    --cube-green: #3ddb7a;
+    --cube-white: #ffffff;
+    --cube-yellow: #f5e663;
+}
+
+/* =========================================
+   RESET & BASE
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: radial-gradient(circle at top, #121826, var(--bg-dark));
+    color: var(--text-main);
+    padding-top: 72px;
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* FIXED COLOR IDS */
+#u { color: var(--cube-red); }
+#c { color: var(--cube-blue); }
+#s { color: var(--cube-yellow); }
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: #ffffff;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: 0.4px;
+}
+
+/* Paragraphs */
+p, li, span, label {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* Muted */
+.text-muted {
+    color: var(--text-soft) !important;
+}
+
+/* =========================================
+   CAROUSEL FIX (TEXT CENTERING)
+========================================= */
+
+.carousel-caption {
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: auto;
+}
+
+.carousel-caption h1,
+.carousel-caption h2,
+.carousel-caption p {
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+}
+
+#solvefast1{
+    color: var(--cube-green);
+}
+
+#solvefast2{
+    color: var(--cube-yellow);
+}
+
+#solvefast3{
+    color: var(--cube-red);
+}
+
+.carousel-item h3{
+    font-size: 40px;
+}
+
+.carousel-item p{
+    font-size: 20px;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    background: rgba(10, 13, 18, 0.96);
+    backdrop-filter: blur(8px);
+    padding: 12px 20px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.6);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--text-main) !important;
+}
+
+.navbar .nav-link {
+    color: var(--text-muted) !important;
+    margin-left: 12px;
+    font-weight: 500;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+    color: var(--accent) !important;
+}
+
+/* =========================================
+   CARDS
+========================================= */
+
+.card {
+    background: linear-gradient(145deg, var(--bg-card), #10141b);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    border: none;
+    box-shadow:
+        0 8px 25px rgba(0,0,0,0.55),
+        inset 0 1px 0 rgba(255,255,255,0.04);
+}
+
+.card h3, .card h4 {
+    margin-bottom: 8px;
+}
+
+.card h3, .card h4 {
+    margin-bottom: 8px;
+}
+.card h5{
+    color: white;
+}
+.card p {
+    margin-bottom: 8px;
+}
+
+
+#understandingNotations1{
+    color: var(--cube-blue);
+}
+
+#understandingNotations2{
+    color: var(--cube-green);
+}
+
+#understandingNotations3{
+    color: var(--cube-orange);
+}
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn {
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #33ccff, #0077ff);
+    border: none;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #00aaff, #0055ff);
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #35e68c, #00b56a);
+    border: none;
+}
+
+.btn-success:hover {
+    background: linear-gradient(135deg, #13ba64, #02824d);
+    border: none;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff5c5c, #cc0000);
+    border: none;
+}
+
+.btn-danger:hover {
+    background: linear-gradient(135deg, #ee3030, #a10303);
+    border: none;
+}
+
+.btn-warning{
+    background: linear-gradient(135deg, #ecfb66, #e5f933);
+    border: none;
+}
+
+.btn-warning:hover{
+    background: linear-gradient(135deg, #c8d83b, #bbcb32);
+    border: none;
+}
+
+/* =========================================
+   CUBE STICKERS
+========================================= */
+
+.cube-sticker {
+    width: 100%;
+    padding-bottom: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #555;
+    box-shadow:
+        inset 0 1px 3px rgba(255,255,255,0.25),
+        inset 0 -3px 6px rgba(0,0,0,0.6),
+        0 2px 5px rgba(0,0,0,0.6);
+}
+
+.cube-sticker:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* Cube Colors */
+.color-U { background: var(--cube-white); }
+.color-D { background: var(--cube-yellow); }
+.color-L { background: var(--cube-orange); }
+.color-R { background: var(--cube-red); }
+.color-F { background: var(--cube-green); }
+.color-B { background: var(--cube-blue); }
+
+
+
+/* =========================================
+   CAMERA / SCANNER
+========================================= */
+
+#camera-container {
+    max-width: 500px;
+    margin: 24px auto;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative; /* YE ADD KAREIN: Taaki canvas iske andar rahe */
+    box-shadow: 0 0 0 2px rgba(0,255,170,0.18), 0 8px 30px rgba(0,0,0,0.85);
+    aspect-ratio: 4 / 3; /* Optional: Agar video load hone se pehle container jump kare */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#webcamFeed {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Isse video container mein fit ho jayegi */
+    display: block;
+}
+
+#detectionCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;  /* Canvas ki width video jitni honi chahiye */
+    height: 100%; /* Canvas ki height video jitni honi chahiye */
+    pointer-events: none;
+    z-index: 10;   /* Taaki ye video ke upar dikhe */
+}
+
+/* =========================================
+   STATUS PANEL
+========================================= */
+
+#cube-status-panel {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 620px;
+    margin: 24px auto;
+}
+
+.face-grid-wrapper {
+    background: var(--bg-soft);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.face-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3px;
+    padding: 4px;
+    background: #000;
+    border-radius: 8px;
+    position: center;
+}
+
+.face-grid.captured {
+    box-shadow:
+        0 0 10px var(--accent),
+        inset 0 0 8px rgba(0,255,170,0.35);
+}
+
+/* =========================================
+   MANUAL INPUT LAYOUT
+========================================= */
+
+#manual-input-layout {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 16px;
+    max-width: 900px;
+    margin: 32px auto;
+}
+
+.face-container {
+    background: var(--bg-soft);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.05);
+    text-align: center;
+}
+
+.face-container h5 {
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #ffffff; /* VISIBILITY FIX */
+    letter-spacing: 1px;
+}
+
+/* Cross layout */
+.face-container.U { grid-column: 4 / span 3; }
+.face-container.L { grid-column: 1 / span 3; }
+.face-container.F { grid-column: 4 / span 3; }
+.face-container.R { grid-column: 7 / span 3; }
+.face-container.B { grid-column: 4 / span 3; }
+.face-container.D { grid-column: 4 / span 3; }
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    background: linear-gradient(to top, #0a0d12, var(--bg-card));
+    border-top: 1px solid rgba(255,255,255,0.06);
+    padding: 18px 0;
+    margin-top: 40px;
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    text-align: center;
+}

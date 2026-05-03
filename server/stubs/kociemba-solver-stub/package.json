@@ -1,0 +1,6 @@
+{
+  "name": "kociemba-solver-stub",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "Placeholder for the Kociemba solver module."
+}
