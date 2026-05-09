@@ -19,8 +19,7 @@
     "chalk": "^4.1.2",
     "cube-solver": "^2.4.1",
     "cubejs": "^1.1.0",
-    "express": "^4.17.1",
-    "kociemba-solver-stub": "file:./stubs/kociemba-solver-stub"
+    "express": "^4.17.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.11"
